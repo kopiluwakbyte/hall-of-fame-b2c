@@ -1,6 +1,6 @@
 // === Konstanta URL Sheet CSV ===
-const sheet1URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSafbKaDWKFz7KgimHdBVbMm6mZg-9pmEzLhbwHN2ttWq5HZDcPSRRFgh7n6JNiwGgGAGDKhtQCxat9/pub?gid=0&single=true&output=csv';
-const sheet2URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSafbKaDWKFz7KgimHdBVbMm6mZg-9pmEzLhbwHN2ttWq5HZDcPSRRFgh7n6JNiwGgGAGDKhtQCxat9/pub?gid=4322856&single=true&output=csv';
+const sheet1URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRxuT_FEnjC-6HRuMF4hwvIVATpgusXdw8P9qIJFqntxjh0N2TMRgqiWzw6mSClLqxXqQz933KW8XzB/pub?gid=0&single=true&output=csv';
+const sheet2URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRxuT_FEnjC-6HRuMF4hwvIVATpgusXdw8P9qIJFqntxjh0N2TMRgqiWzw6mSClLqxXqQz933KW8XzB/pub?gid=4322856&single=true&output=csv';
 
 // === Load Data saat DOM Siap ===
 document.addEventListener("DOMContentLoaded", function () {
