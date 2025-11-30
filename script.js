@@ -133,7 +133,7 @@ function renderPieChart(data, field) {
         },
         legend: {
           position: 'bottom'
-        }
+        } 
       }
     },
     plugins: [ChartDataLabels]
